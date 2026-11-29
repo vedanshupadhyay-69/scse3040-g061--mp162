@@ -1,6 +1,5 @@
-group_id: "G061"
-problem_id: "MP162"
-
+group_id: G061
+problem_id: MP162
 data_issues:
   leaking_column:
     present: false
@@ -12,7 +11,7 @@ data_issues:
     factor: null
   sentinel_value:
     present: true
-    column: "patients_ahead"
+    column: patients_ahead
     value: -1
     count: 36
   duplicate_rows:
@@ -28,15 +27,13 @@ data_issues:
     count: 14
   spelling_variants:
     present: true
-    column: "department"
+    column: department
     true_levels: 3
-
 tracking:
-  experiment_name: null
-  best_run_id: null
-  registered_model_name: null
-  champion_version: null
-
+  experiment_name: mp162_opd_wait_time
+  best_run_id: 0b07d7c4c01847599ae24f2703c9c5d8
+  registered_model_name: mp162_wait_time_model
+  champion_version: 2
 monitoring:
   psi:
     patients_ahead: 0.0525
@@ -45,12 +42,12 @@ monitoring:
     avg_consult_min: 5.3534
     lab_tests_pending: 0.0142
     distance_km: 0.0419
-  most_drifted_feature: "avg_consult_min"
+  most_drifted_feature: avg_consult_min
   mae_by_group:
-    'Old Wing': null
-    'New Wing': null
-    'Annexe': null
-  worst_served_group: null
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+    Old Wing: 40.9392
+    New Wing: 8.0808
+    Annexe: 7.608
+  worst_served_group: Old Wing
+  mae_v1_on_check: 18.2927
+  mae_v2_on_check: 12.27
+  decision: promote
